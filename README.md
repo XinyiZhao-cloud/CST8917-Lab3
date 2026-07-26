@@ -226,7 +226,7 @@ A sedan booking in Ottawa was confirmed successfully.
 
 ![Confirmed Logic App workflow](screenshots/logic-app-workflow-confirmed.png)
 
-![Confirmation email](screenshots/confirm-email.png)
+![Confirmation email](screenshots/comfirm-email.png)
 
 ### Rejected Booking
 
