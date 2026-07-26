@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Azure Functions local settings
+local.settings.json
+
+# Azurite local data
+AzuriteConfig
+__azurite_db_*.json
+__blobstorage__/
+__queuestorage__/
+
+# Editor and macOS
+.vscode/
+.DS_Store
