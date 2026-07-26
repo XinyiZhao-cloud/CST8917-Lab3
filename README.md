@@ -20,6 +20,11 @@ Customers submit vehicle booking requests through a web client. Requests are pla
 https://youtu.be/r_gA58xHzcA
 
 > The video is uploaded as an unlisted YouTube video.
+> #### Demo Recording Note
+
+The demo was recorded using single-window screen capture. When the confirmation and rejection emails were opened during the recording, the email application appeared in a separate window and was therefore not visible in the captured video.
+
+The demo still includes the actions used to open both emails. Screenshots of the successfully received confirmation and rejection emails are included in this README under the End-to-End Results section as supporting evidence.
 
 ## Architecture
 
